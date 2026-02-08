@@ -4,13 +4,13 @@ class Mahasiswa:
         self.ArrayMahasiswa = [[None, None] for _ in range(self.capacity)]
         self.count = 0
 
-    def show_ArraMahasiswa(self):
+    def show_ArrayMahasiswa(self):
         if self.count == 0:
             print("\n[!] Array Kosong.")
         else:
             print("\n--- Data Mahasiswa ---")
             for i in range(self.count):
-                print(f"{i+1}. NIM: {self.ArrayMahasiswa[i][0]}, Nama: {self.ArrayMahasiswa[i][1]}")
+                print(f"{i+1}. {self.ArrayMahasiswa[i][0]} - {self.ArrayMahasiswa[i][1]}")
 
     def insert_at_pos(self, pos, nim, nama):
         if self.count >= self.capacity:
@@ -72,8 +72,9 @@ def main():
                     break
             if not found: print("Data tidak ditemukan.")
 
-        elif choice == '8': mhs.show_data()
+        elif choice == '8': mhs.show_ArrayMahasiswa()
         elif choice == '9': break
 
 if __name__ == "__main__":
+
     main()
